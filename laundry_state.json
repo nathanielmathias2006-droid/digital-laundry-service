@@ -1,0 +1,75 @@
+{
+  "providers": [
+    {
+      "provider_id": "CL-01",
+      "name": "CleanHub Juja",
+      "location": "Juja Gate A",
+      "base_rate": 250.0,
+      "is_available": true,
+      "provider_type": "commercial",
+      "rate_per_kg": 250.0,
+      "has_delivery": true,
+      "delivery_fee": 150.0
+    },
+    {
+      "provider_id": "CL-02",
+      "name": "WashPro Express",
+      "location": "Juja Gate A",
+      "base_rate": 200.0,
+      "is_available": true,
+      "provider_type": "commercial",
+      "rate_per_kg": 200.0,
+      "has_delivery": false,
+      "delivery_fee": 0.0
+    },
+    {
+      "provider_id": "MF-01",
+      "name": "Amina HandWash",
+      "location": "Juja Gate A",
+      "base_rate": 500.0,
+      "is_available": true,
+      "provider_type": "mama_fua",
+      "rate_per_basket": 500.0,
+      "on_site_service": true
+    },
+    {
+      "provider_id": "CL-03",
+      "name": "Highpoint Suds",
+      "location": "Highpoint",
+      "base_rate": 220.0,
+      "is_available": true,
+      "provider_type": "commercial",
+      "rate_per_kg": 220.0,
+      "has_delivery": true,
+      "delivery_fee": 120.0
+    }
+  ],
+  "bookings": [
+    {
+      "booking_id": "BK-1",
+      "customer": {
+        "customer_id": "C-01",
+        "name": "Test",
+        "location": "Juja Gate A",
+        "budget_limit": 600.0
+      },
+      "provider_id": "CL-01",
+      "load": 3.0,
+      "total_cost": 900.0,
+      "status": "COMPLETED"
+    },
+    {
+      "booking_id": "BK-002",
+      "customer": {
+        "customer_id": "C-01",
+        "name": "Nathaniel Nyagah",
+        "location": "Juja Gate A",
+        "budget_limit": 600.0
+      },
+      "provider_id": "CL-01",
+      "load": 3.0,
+      "total_cost": 900.0,
+      "status": "COMPLETED"
+    }
+  ]
+}
